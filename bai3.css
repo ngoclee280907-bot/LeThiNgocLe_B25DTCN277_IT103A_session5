@@ -1,0 +1,32 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.box {
+    background-color: #f4f4f9;
+    padding: 20px;
+}
+
+.header {
+    text-align: center;
+}
+
+h2 {
+    color: #1e90ff;
+}
+
+.list {
+    margin-left: 50px;
+}
+
+.muc-1 {
+    text-decoration: line-through;
+}
+
+.muc-2 {
+    font-weight: bold;
+}
+
+.muc-3 {
+    font-family: monospace;
+}

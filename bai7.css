@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    text-align: center;
+}
+
+.banner {
+    background-color: #f4f8fb;
+    padding: 30px 20px;
+}
+
+.tieu-de-lon {
+    color: #1e90ff;
+    margin-bottom: 10px;
+}
+
+.slogan {
+    color: #1e90ff;
+    font-style: italic;
+    margin-top: 0;
+    margin-bottom: 30px;
+}
+
+img {
+    width: 450px;
+    height: auto;
+    border-radius: 5px;
+}
+
+.danh-sach-dia-chi {
+    background-color: white;
+    padding: 20px;
+}
+
+.tieu-de-nho {
+    color: #00bfff;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+p {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.co-so-1 {
+    color: red;
+}
+
+.co-so-2 {
+    font-style: italic;
+}
+
+.co-so-3 {
+    text-decoration: underline;
+}
+
+.co-so-4 {
+    font-weight: bold;
+}

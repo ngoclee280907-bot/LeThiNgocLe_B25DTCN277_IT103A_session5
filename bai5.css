@@ -1,0 +1,38 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.tieu-de {
+    color: #1e90ff;
+    margin-top: 30px;
+}
+
+input, textarea {
+    width: 400px;           
+    padding: 10px;          
+    border: 1px solid #1e90ff; 
+    font-size: 16px;      
+    color: #555;          
+    outline: none;         
+}
+
+textarea {
+    height: 120px;
+    font-family: Arial, sans-serif;
+}
+
+p {
+    margin-bottom: 5px;
+    margin-top: 15px;
+    font-size: 18px;
+}
+
+button {
+    background-color: #00bfff; 
+    color: white;             
+    font-size: 18px;
+    padding: 5px 25px;
+    border: 2px solid black;  
+    cursor: pointer;
+}

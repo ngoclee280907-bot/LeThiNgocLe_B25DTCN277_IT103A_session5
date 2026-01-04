@@ -1,0 +1,21 @@
+body {
+    font-family: Arial, sans-serif;
+}
+
+.khung {
+    background-color: #f4f4f9;
+    padding: 30px;
+}
+
+.tieu-de {
+    color: #1e90ff;
+    text-align: center;
+}
+
+.noi-dung {
+    margin-bottom: 40px;
+}
+
+.thong-tin p {
+    margin: 10px 0;
+}
